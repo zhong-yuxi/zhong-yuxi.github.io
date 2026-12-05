@@ -1,0 +1,211 @@
+.about-hero {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+}
+
+.about-hero-caption {
+    background: radial-gradient(ellipse 66% 83% at 10% 105%,
+        rgb(15 28 41 / .78), rgb(23 39 52 / .52) 36%, rgb(26 45 57 / .16) 69%, transparent);
+    padding-block: 1.5rem;
+}
+
+#paige-page-content:has(.about-intro) {
+    width: 100%;
+}
+
+#paige-page-content > .about-intro {
+    display: grid;
+    gap: 1.5rem;
+    margin-bottom: 2.75rem;
+}
+
+.about-portrait .paige-shortcode-image {
+    margin-bottom: 0;
+}
+
+.about-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.about-bio {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.about-bio .bio-text {
+    margin: 0;
+}
+
+.about-bio .bio-text + .bio-text {
+    margin-top: .625rem;
+}
+
+.about-bio .about-greeting + .bio-text {
+    margin-top: 1.3125rem;
+}
+
+.about-contact {
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+.about-contact-label {
+    display: block;
+    padding-top: .8125rem;
+    border-top: 1px solid var(--bs-border-color);
+    margin: 0 0 .25rem;
+    color: var(--bs-secondary-color);
+    font: .75rem/1.5 'MyJost', sans-serif;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+:lang(zh) > .about-contact-label {
+    font-family: 'LXGWWenKai', sans-serif;
+}
+
+.about-contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .625rem;
+    margin-left: -.4375rem;
+}
+
+.about-contact-links a {
+    position: relative;
+    width: 52px;
+    height: 48px;
+    border-radius: 5px;
+}
+
+.about-contact-links a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.about-contact-links img {
+    position: absolute;
+    left: 50%;
+    bottom: var(--art-bottom);
+    width: var(--image-size);
+    height: auto;
+    transform: translateX(-50%);
+    mix-blend-mode: darken;
+}
+
+/* The illustrations have different white margins. Each visible mark is 43px high. */
+.about-icon-email { --image-size: 55.25px; --art-bottom: -6.17px; }
+.about-icon-cv { --image-size: 54.08px; --art-bottom: -5.56px; }
+.about-icon-instagram { --image-size: 57.79px; --art-bottom: -7.24px; }
+.about-icon-x { --image-size: 64.89px; --art-bottom: -10.25px; }
+
+#paige-site:has(.about-intro) {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 1rem);
+}
+
+#paige-site:has(.about-intro) #paige-site-footer {
+    margin-top: auto;
+}
+
+[data-bs-theme="light"] body:has(.about-intro) {
+    background-color: #fbfaf7;
+}
+
+[data-bs-theme="dark"] .about-contact-links a {
+    background: #fbfaf7;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+@media (prefers-color-scheme: light) {
+    :root:not([data-bs-theme="dark"]) body:has(.about-intro) {
+        background-color: #fbfaf7;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-bs-theme="light"]) .about-contact-links a {
+        background: #fbfaf7;
+        isolation: isolate;
+        overflow: hidden;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #paige-page-content > .about-intro {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .about-hero-caption {
+        padding-bottom: 3rem;
+    }
+
+    .about-hero-caption .container {
+        padding-inline: calc(var(--bs-gutter-x) / 2 + 1rem);
+    }
+
+    #paige-page-content > .about-intro {
+        grid-template-columns: minmax(0, 27.375rem) minmax(0, 36.875rem);
+        column-gap: clamp(2rem, 6.1vw, 5.5rem);
+        width: 100%;
+        padding-inline: 1rem;
+    }
+
+    .about-portrait {
+        align-self: start;
+    }
+
+    .about-bio .about-greeting {
+        margin-top: -.4375rem;
+    }
+
+    .about-bio-centered > .about-bio-copy {
+        margin-block: auto;
+        padding-block: 1rem;
+    }
+
+    .about-bio-centered .about-greeting {
+        margin-top: 0;
+    }
+
+    .about-bio-centered > .about-contact {
+        margin-top: 0;
+        padding-top: 0;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    #paige-page-content > .about-intro {
+        grid-template-columns: minmax(0, 25rem) minmax(0, 1fr);
+        column-gap: 2rem;
+    }
+
+    .about-portrait {
+        align-self: stretch;
+        min-height: 31rem;
+    }
+
+    .about-portrait .paige-shortcode-image {
+        position: relative;
+        height: 100%;
+    }
+
+    .about-portrait img {
+        position: absolute;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .about-hero-caption {
+        background: linear-gradient(to top, rgb(0 0 0 / .6), transparent);
+    }
+}
