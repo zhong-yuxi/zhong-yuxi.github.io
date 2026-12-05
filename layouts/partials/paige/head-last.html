@@ -15,3 +15,7 @@
     <link rel="stylesheet" href="{{ `css/gallery-preview.css?v=4` | relURL }}">
     <script src="{{ `js/gallery-preview.js?v=3` | relURL }}" defer></script>
 {{ end }}
+
+{{ if .IsHome }}
+    <link rel="stylesheet" href="{{ `css/about.css` | relURL }}">
+{{ end }}

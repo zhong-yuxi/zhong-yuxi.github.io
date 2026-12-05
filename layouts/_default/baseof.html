@@ -20,9 +20,24 @@
             🌟 1. 全新设计的加载幕布 (HTML)
             ========================================== -->
     <script>
-        // 每次打开或刷新页面时，以相同概率随机选择一套加载动画。
-        const loaderVariants = ['mouse', 'snow-lion'];
-        document.documentElement.dataset.loaderVariant = loaderVariants[Math.floor(Math.random() * loaderVariants.length)];
+        (() => {
+            const key = 'yuxi-next-loader-variant';
+            let variant = 'mouse';
+
+            for (const storageName of ['localStorage', 'sessionStorage']) {
+                try {
+                    const storage = window[storageName];
+                    const saved = storage.getItem(key) === 'snow-lion' ? 'snow-lion' : 'mouse';
+                    storage.setItem(key, saved === 'mouse' ? 'snow-lion' : 'mouse');
+                    variant = saved;
+                    break;
+                } catch {
+                    // Try the next storage option if the browser blocks this one.
+                }
+            }
+
+            document.documentElement.dataset.loaderVariant = variant;
+        })();
     </script>
     <div id="my-preloader">
         <div class="loader-container loader-container--mouse">

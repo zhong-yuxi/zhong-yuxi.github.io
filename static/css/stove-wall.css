@@ -1,0 +1,144 @@
+#paige-page-content:has(.stove-explorer) {
+    width: 100%;
+}
+
+.stove-choice {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.stove-choice:focus-visible,
+#hotspots-container > .hotspot-circle:focus-visible {
+    outline: 2px solid var(--bs-emphasis-color);
+    outline-offset: 3px;
+}
+
+.stove-explorer {
+    --stove-gap: clamp(1rem, 3vw, 2.5rem);
+    display: grid;
+    align-items: start;
+    align-content: start;
+    gap: .75rem var(--stove-gap);
+    max-width: 70rem;
+    min-height: 100svh;
+    margin-inline: auto;
+    scroll-margin-top: 1rem;
+    overflow-anchor: none;
+}
+
+.stove-toolbar {
+    display: grid;
+    justify-items: start;
+    align-items: center;
+    gap: .75rem;
+    font-family: 'MyJost', sans-serif;
+}
+
+.stove-hint {
+    justify-self: center;
+    margin: 0;
+    color: #008b8b;
+    text-align: center;
+}
+
+.stove-motif-title {
+    margin: 0 0 .375rem;
+    color: var(--bs-emphasis-color);
+    font-family: 'MyJost', sans-serif;
+}
+
+.stove-caption {
+    margin: 0;
+    color: var(--bs-secondary-color);
+    font-size: .925rem;
+    line-height: 1.55;
+}
+
+.stove-frame {
+    position: relative;
+}
+
+.stove-frame img,
+.stove-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#hotspots-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+#hotspots-container > .hotspot-circle {
+    pointer-events: auto;
+}
+
+.stove-gallery img + img {
+    margin-top: 1rem;
+}
+
+[data-bs-theme="dark"] .stove-hint {
+    color: #24f1ff;
+}
+
+@media (prefers-color-scheme: dark) {
+    .stove-hint {
+        color: #24f1ff;
+    }
+}
+
+@media (min-width: 768px) {
+    .stove-explorer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .stove-explorer.has-motif {
+        --stove-detail-height: max(15rem, calc(100svh - 16.5rem));
+        max-width: min(70rem, calc(1.5 * var(--stove-detail-height) + var(--stove-gap)));
+    }
+
+    .stove-toolbar {
+        grid-column: 1 / -1;
+        grid-template-columns: 1fr auto 1fr;
+    }
+
+    .stove-frame {
+        --stove-view-height: max(15rem, calc(100svh - 5rem));
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: center;
+        width: min(100%, calc(.75 * var(--stove-view-height)));
+    }
+
+    .stove-explorer.has-motif .stove-frame {
+        grid-column: 1;
+        grid-row: 3;
+        width: 100%;
+    }
+
+    .stove-motif-summary {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .stove-gallery {
+        grid-column: 2;
+        grid-row: 3;
+    }
+}
+
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+    .stove-explorer.has-motif .stove-frame {
+        animation: stove-move-left .36s ease;
+    }
+
+    @keyframes stove-move-left {
+        from { transform: translateX(calc(50% + var(--stove-gap) / 2)); }
+        to { transform: translateX(0); }
+    }
+}
