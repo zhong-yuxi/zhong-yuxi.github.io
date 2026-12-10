@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/css/photo-search.css?v=3">
+<link rel="stylesheet" href="/css/photo-search.css?v=4">
 
 <style>
 #paige-site-title,
@@ -237,6 +237,42 @@ font-family: 'Sparose', serif;
     </div>
   </a>
 
+  <!-- 卡片 5: 山脉 -->
+  <a href="/photos/mountains/" class="photo-card" style="background-image: url('/images/photomountain.jpg');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>Mountains</h3>
+      <p>The fleeting contours of the land.</p>
+    </div>
+  </a>
+
+<!-- 卡片 4: 塑造 -->
+  <a href="/photos/making/" class="photo-card" style="background-image: url('/images/photomaking.jpg');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>Making</h3>
+      <p>Where earth takes form by hand.</p>
+    </div>
+  </a>
+  
+  <!-- 卡片 7: 戏曲/戏剧 -->
+  <a href="/photos/opera/" class="photo-card" style="background-image: url('/images/photoopera.jpg');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>Opera</h3>
+      <p>Peking Opera in Life and Performance.</p>
+    </div>
+  </a>
+  
+<!-- 卡片 8: 顗糯 -->
+  <a href="/photos/yinuo/" class="photo-card" style="background-image: url('/images/photoyinuo.webp');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>YiNuo</h3>
+      <p>The heartbeat at my feet.</p>
+    </div>
+  </a>
+
   <!-- 卡片 2: 寺庙 -->
   <a href="/photos/temple/" class="photo-card" style="background-image: url('/images/phototemple.jpg');">
     <div class="card-top">-</div>
@@ -263,52 +299,16 @@ font-family: 'Sparose', serif;
       <p>Nostalgic tones and grain-rich storytelling on celluloid.</p>
     </div>
   </a>
-  
-<!-- 卡片 8: 顗糯 -->
-  <a href="/photos/yinuo/" class="photo-card" style="background-image: url('/images/photoyinuo.webp');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>YiNuo</h3>
-      <p>The heartbeat at my feet.</p>
-    </div>
-  </a>
-
-  <!-- 卡片 5: 山脉 -->
-  <a href="/photos/mountains/" class="photo-card" style="background-image: url('/images/photomountain.jpg');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>Mountains</h3>
-      <p>The fleeting contours of the land.</p>
-    </div>
-  </a>
-
-  <!-- 卡片 7: 戏曲/戏剧 -->
-  <a href="/photos/opera/" class="photo-card" style="background-image: url('/images/photoopera.jpg');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>Opera</h3>
-      <p>Peking Opera in Life and Performance.</p>
-    </div>
-  </a>
-  
-<!-- 卡片 4: 塑造 -->
-  <a href="/photos/making/" class="photo-card" style="background-image: url('/images/photomaking.jpg');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>Making</h3>
-      <p>Where earth takes form by hand.</p>
-    </div>
-  </a>
 
 </div>
 
 <section class="photo-search photo-search--en" aria-label="Photo search">
   <figure class="photo-search__figure">
     <img class="photo-search__image" src="/images/childhood-shop.webp" alt="Yuxi Zhong at three or four years old inside his grandmother's small shop in Xiangcheng" width="1600" height="1071" loading="lazy" decoding="async">
-    <figcaption class="photo-search__caption">At the age of three or four, inside my grandmother’s small shop. This is not one of the photographs I am looking for; it is included only as a reference.</figcaption>
+    <figcaption class="photo-search__caption">Reference photo of me at three or four in my grandmother’s shop.</figcaption>
   </figure>
   <div class="photo-search__content">
     <p class="photo-search__eyebrow">PHOTO SEARCH</p>
-    <p class="photo-search__text">According to my mother, around 2000, a visitor—possibly from Europe—photographed me at the age of two or three in Xiangcheng. My mother met the visitor at the time, but they did not exchange contact details, and our family has never seen the photographs. If you know who the photographer might have been, please <a class="photo-search__link" href="mailto:yuxi.zhonggg@gmail.com">get in touch</a>.</p>
+    <p class="photo-search__text">According to my mother, around 2000, a visitor from abroad photographed me in Xiangcheng when I was two or three. My mother met the visitor at the time, but they did not exchange contact details, and our family has never seen the photographs. If you know who the photographer might have been, please <a class="photo-search__link" href="mailto:yuxi.zhonggg@gmail.com">get in touch</a>.</p>
   </div>
 </section>

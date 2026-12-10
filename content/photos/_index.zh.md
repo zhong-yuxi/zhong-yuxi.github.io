@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/css/photo-search.css?v=3">
+<link rel="stylesheet" href="/css/photo-search.css?v=4">
 
 <style>
 #paige-site-title,
@@ -258,6 +258,42 @@
     </div>
   </a>
 
+  <!-- 卡片 5: 山脉 -->
+  <a href="/zh/photos/mountains/" class="photo-card" style="background-image: url('/images/photomountain.jpg');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>群山</h3>
+      <p>大地的起伏</p>
+    </div>
+  </a>
+
+<!-- 卡片 4: 塑造 -->
+  <a href="/zh/photos/making/" class="photo-card" style="background-image: url('/images/photomaking.jpg');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>塑造</h3>
+      <p>手起，形生</p>
+    </div>
+  </a>
+  
+  <!-- 卡片 7: 戏曲/戏剧 -->
+  <a href="/zh/photos/opera/" class="photo-card" style="background-image: url('/images/photoopera.jpg');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>戏曲</h3>
+      <p>戏里戏外</p>
+    </div>
+  </a>
+  
+<!-- 卡片 8: 顗糯 -->
+  <a href="/zh/photos/yinuo/" class="photo-card" style="background-image: url('/images/photoyinuo.webp');">
+    <div class="card-top">-</div>
+    <div class="card-bottom">
+      <h3>顗糯</h3>
+      <p>真正的绅士</p>
+    </div>
+  </a>
+
   <!-- 卡片 2: 寺庙 -->
   <a href="/zh/photos/temple/" class="photo-card" style="background-image: url('/images/phototemple.jpg');">
     <div class="card-top">-</div>
@@ -284,52 +320,16 @@
       <p>颗粒间的故事</p>
     </div>
   </a>
-  
-<!-- 卡片 8: 顗糯 -->
-  <a href="/zh/photos/yinuo/" class="photo-card" style="background-image: url('/images/photoyinuo.webp');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>顗糯</h3>
-      <p>真正的绅士</p>
-    </div>
-  </a>
-
-  <!-- 卡片 5: 山脉 -->
-  <a href="/zh/photos/mountains/" class="photo-card" style="background-image: url('/images/photomountain.jpg');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>群山</h3>
-      <p>大地的起伏</p>
-    </div>
-  </a>
-
-  <!-- 卡片 7: 戏曲/戏剧 -->
-  <a href="/zh/photos/opera/" class="photo-card" style="background-image: url('/images/photoopera.jpg');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>戏曲</h3>
-      <p>戏里戏外</p>
-    </div>
-  </a>
-  
-<!-- 卡片 4: 塑造 -->
-  <a href="/zh/photos/making/" class="photo-card" style="background-image: url('/images/photomaking.jpg');">
-    <div class="card-top">-</div>
-    <div class="card-bottom">
-      <h3>塑造</h3>
-      <p>手起，形生</p>
-    </div>
-  </a>
 
 </div>
 
 <section class="photo-search photo-search--zh" aria-label="照片寻访">
   <figure class="photo-search__figure">
     <img class="photo-search__image" src="/images/childhood-shop.webp" alt="三四岁时在乡城外婆小卖部里的钟誉熙" width="1600" height="1071" loading="lazy" decoding="async">
-    <figcaption class="photo-search__caption">三四岁时的我，在外婆的小卖部里。此图并非所寻找的照片，仅作人物与场景参考。</figcaption>
+    <figcaption class="photo-search__caption">三四岁时的我，在外婆的小卖部里（参考照片）。</figcaption>
   </figure>
   <div class="photo-search__content">
     <p class="photo-search__eyebrow">照片寻访</p>
-    <p class="photo-search__text">据母亲回忆，2000年左右，一位可能来自欧洲的访客曾在乡城为两三岁的我拍照。母亲当时见过这位访客，但双方没有留下联系方式，我们也未曾见过那些照片。如果你知道拍摄者是谁，欢迎<a class="photo-search__link" href="mailto:yuxi.zhonggg@gmail.com">与我联系</a>。</p>
+    <p class="photo-search__text">据母亲回忆，2000年左右，一位来自国外的访客曾在乡城为两三岁的我拍照。母亲当时见过这位访客，但双方没有留下联系方式，我们也未曾见过那些照片。如果你知道拍摄者是谁，欢迎<a class="photo-search__link" href="mailto:yuxi.zhonggg@gmail.com">与我联系</a>。</p>
   </div>
 </section>
