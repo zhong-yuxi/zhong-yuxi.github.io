@@ -17,7 +17,7 @@
   margin: clamp(3rem, 5vw, 4.5rem) auto 1rem;
   padding-top: clamp(1.5rem, 3vw, 2.25rem);
   gap: clamp(1.5rem, 3vw, 2.5rem);
-  align-items: center;
+  align-items: start;
   border-top: 1px solid rgba(0, 139, 139, 0.24);
   color: #3e4648;
 }
@@ -76,6 +76,7 @@
 @media (max-width: 800px) {
   .photo-search {
     grid-template-columns: 1fr;
+    align-items: center;
     width: min(100% - 36px, 640px);
     margin-top: 3rem;
     gap: 1.25rem;
